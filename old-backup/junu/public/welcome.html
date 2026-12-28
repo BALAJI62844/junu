@@ -1,0 +1,55 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JUNU: work near you</title>
+<style>
+:root{--ink:#191d45;--sun:#ffc21a;--bg:#f4f6fb;--line:#d6dbea}html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 system-ui,sans-serif}*{box-sizing:border-box}
+header{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;gap:24px;align-items:center;padding:12px 6vw;background:#fff;border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:8px;font-weight:900;font-size:28px;margin-right:auto}
+a{color:inherit}nav a{text-decoration:none;margin-right:20px}nav a:hover{border-bottom:3px solid var(--sun)}
+.btn{display:inline-block;background:var(--sun);border:0;border-radius:10px;padding:12px 24px;font:700 18px system-ui;text-decoration:none;cursor:pointer;transition:transform .2s,box-shadow .2s;color:var(--ink)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 20px #191d4533}
+section{max-width:1500px;margin:auto;padding:70px 6vw}h1{font-size:clamp(40px,5vw,84px);line-height:1.05;margin:0 0 20px}h2{font-size:40px}
+.hero{min-height:82vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.down{align-self:center;margin-top:60px;text-align:center;text-decoration:none;animation:bob 1.6s infinite}@keyframes bob{50%{transform:translateY(10px)}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px}
+.box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;transition:transform .3s,border-color .3s}.box:hover{transform:translateY(-6px);border-color:var(--sun)}.box h3{margin-top:0}
+.js .reveal{opacity:0;transform:translateY(40px);transition:opacity .6s,transform .6s}.js .reveal.show{opacity:1;transform:none}
+.lanes{display:grid;grid-template-columns:1fr 1fr;gap:24px}.flow{display:flex;flex-direction:column;align-items:center}
+.step{width:100%;max-width:460px;background:#fff;border:2px solid var(--ink);border-radius:12px;padding:14px;text-align:center}.step.meet{background:var(--sun)}
+.arrow{font-size:30px;animation:bob 1.6s infinite}
+footer{background:var(--ink);color:#fff;padding:50px 6vw}details{border-bottom:1px solid #444a80;padding:12px 0}summary{cursor:pointer;font-weight:700}
+input,textarea{display:block;width:100%;max-width:520px;margin:8px 0;padding:10px;font:16px system-ui;border-radius:8px;border:1px solid var(--line)}
+dialog{border:0;border-radius:16px;max-width:520px}
+@media(max-width:700px){.lanes{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body>
+<header><div class="logo"><svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2a14 14 0 0 1 14 14c0 10-14 22-14 22S6 26 6 16A14 14 0 0 1 20 2z" fill="#ffc21a"/><path d="M23 9v11a5 5 0 0 1-10 0" fill="none" stroke="#191d45" stroke-width="4"/></svg>JUNU</div>
+<nav><a href="#home">Home</a><a href="/?role=seeker">Need work</a><a href="/?role=giver">Need workers</a><a href="#goals">Our goals</a></nav>
+<button class="btn" onclick="help.showModal()">Help</button></header>
+<main>
+<section class="hero" id="home"><h1>Work near you.<br>Workers near you.</h1><p>For today's urgent shift or a long-term job.</p><p><a class="btn" href="/?role=seeker">I need work</a> <a class="btn" href="/?role=giver">I need workers</a></p><a class="down" href="#about">Scroll down<br>↓</a></section>
+<section id="about"><h2>About us</h2><div class="grid">
+<div class="box reveal"><h3>Why JUNU exists</h3><p>Every day someone nearby needs a pair of hands. A helper does not arrive at a shop. An office needs someone for data entry for a week. A family business gets a large order and cannot manage alone. At the same time, people living a few streets away are free and want to earn, but they never hear about the work.</p><p>Usually the news travels by phone calls, friends and notices on a wall. That is slow, and it reaches only people who already know each other. JUNU is being built to shorten that distance. An employer posts what is needed, a worker with the matching skill sees it, and the two can meet the same day.</p></div>
+<div class="box reveal"><h3>For people who need work</h3><p>Create a free account, choose your skills and describe your experience in your own words. You do not need a long resume. Set your location with a landmark, your phone's position or a pin on the map.</p><p>You then see open jobs that match your skills, within the distance you choose. Each job shows the pay, whether it is urgent or long term, and how far it is. Accept the ones that suit you and follow their progress. If your plans change before you are hired, you can withdraw. Your phone number is shown to an employer only after you are hired.</p></div>
+<div class="box reveal"><h3>For people who need workers</h3><p>Companies, shops, organisations and other employers can create an account. Set your work location once, then post a job with a title, skill, pay and short details. Mark it urgent for today or long term.</p><p>When workers accept, you can read their experience and earlier ratings and see on the map roughly where they are coming from. You decide whom to hire. JUNU does not choose for you. After the work, you rate the person and leave a short review, which helps the next employer. If you no longer need anyone, close the job so that nobody waits.</p></div>
+<div class="box reveal"><h3>Trust and safety</h3><p>Ratings are written after a hire. A worker who receives two bad ratings, or reports of illegal activity, within one year is suspended for one year. The limit is one year so that nobody is shut out for ever.</p><p>Any user can report unpaid work, a fake job or an unsafe place from the Profile screen. Please remember that JUNU does not yet verify employers or check identities. Meet in a public or working place, tell someone where you are going, agree the pay before you start, and never pay anyone to get a job. In danger, call 112.</p></div>
+<div class="box reveal"><h3>Money</h3><p>Creating an account and using JUNU is free today. JUNU does not collect wages or hold anybody's money. Employer and worker agree the amount and pay each other directly, for example in cash or by UPI.</p><p>Because no payment passes through JUNU, we cannot recover or refund wages. Write down the pay, hours and date in the job details before the work begins. If we introduce paid services for businesses later, the price and terms will be shown clearly before anyone is charged.</p></div>
+<div class="box reveal"><h3>Where we are</h3><p>JUNU is at an early stage. We are testing the app, listening to workers and employers, and improving it in small steps. Some things are not available yet, including alerts when the app is closed, chat inside the app and password reset.</p><p>We prefer to say this openly than promise what we cannot deliver. If something confuses you or does not work, use the feedback form below. A short message about what you tried and what happened is the most helpful thing you can send us.</p></div></div></section>
+<section id="goals"><h2>Our goals</h2><div class="grid"><div class="box reveal"><h3>Fill urgent work fast</h3><p>Help an employer find nearby help on the same day.</p></div><div class="box reveal"><h3>Earn close to home</h3><p>Show people the work in their own area, with less travel.</p></div><div class="box reveal"><h3>Fair for both sides</h3><p>Clear pay, private phone numbers and a way to report problems.</p></div></div></section>
+<section id="flow"><h2>Our workflow</h2><div class="lanes">
+<div class="flow"><h3>Job seeker</h3><div class="step reveal">Create account and add skills</div><div class="arrow">↓</div><div class="step reveal">Set location on the map</div><div class="arrow">↓</div><div class="step reveal">See nearby jobs and accept</div></div>
+<div class="flow"><h3>Job giver</h3><div class="step reveal">Create business account</div><div class="arrow">↓</div><div class="step reveal">Set work location</div><div class="arrow">↓</div><div class="step reveal">Post an urgent or long-term job</div></div></div>
+<div class="flow"><div class="arrow">↓</div><div class="step meet reveal">Employer reviews the profile and hires</div><div class="arrow">↓</div><div class="step reveal">Phone numbers are shared and the work is done</div><div class="arrow">↓</div><div class="step reveal">Pay directly, then the employer rates the worker</div></div></section>
+</main>
+<footer>
+<details id="contact"><summary>Contact us</summary><p>Email: [your email] · Phone: [your number] · Address: [your address]</p></details>
+<details><summary>Privacy policy</summary><p>We collect your name, email, phone, location and address, skills, experience, business type, job posts, applications, ratings and reports, to match workers with employers. Phone numbers and full addresses are shown to the other person after hiring. Employers' names, areas and map positions can be seen by logged-in users; a worker's profile is seen by employers they apply to. Data is stored with Supabase. Map and search services receive the places you view or search. You can delete your account in Profile; reviews of a worker are kept. JUNU is for people aged 18 or older. Privacy questions and complaints: [your email].</p></details>
+<details><summary>Web policy</summary><p>Give true information. Do not post fake, unlawful or discriminatory jobs, ask workers for money, or misuse anyone's phone number. We may remove content or suspend accounts that break these rules. JUNU connects people and is not the employer.</p></details>
+<details><summary>Cancellation and refund</summary><p>A job seeker can withdraw before being hired. A job giver can close a job. After hiring, tell the other person as early as possible. JUNU currently takes no payments, so there is nothing for JUNU to refund.</p></details>
+<details><summary>Feedback</summary><form name="feedback" method="POST" data-netlify="true"><input type="hidden" name="form-name" value="feedback"><input name="name" placeholder="Your name" aria-label="Your name"><textarea name="message" required placeholder="Your feedback" aria-label="Your feedback"></textarea><button class="btn">Send</button></form></details>
+</footer>
+<dialog id="help"><h3>Help</h3><p><b>Is it free?</b> Yes, today.</p><p><b>How do I start?</b> Choose Need work or Need workers and create an account.</p><p><b>More questions?</b> After logging in, use the Help button inside the app.</p><form method="dialog"><button class="btn">Close</button></form></dialog>
+<script>
+document.documentElement.classList.add('js');
+const see=new IntersectionObserver(list=>list.forEach(e=>e.isIntersecting&&e.target.classList.add('show')),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>see.observe(el));
+</script></body></html>
